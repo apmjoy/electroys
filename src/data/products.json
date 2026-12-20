@@ -5246,5 +5246,540 @@
   "status": "active",
   "priceCheckedAt": "2026-12-20",
   "image": "/products/lego-icons-project-hail-mary-11389.webp"
+ },
+ {
+  "id": "giiker-super-decoder",
+  "title": "GiiKER Super Decoder Code-Breaking Puzzle",
+  "brand": "GiiKER",
+  "asin": "B0DZ2L6QWL",
+  "ageMin": 5,
+  "ageMax": null,
+  "categories": [
+   "Math & Logic",
+   "Games & Puzzles"
+  ],
+  "priceBand": "$$",
+  "tagline": "Handheld code-breaker: crack a 4-color code in 7 tries, 600 levels",
+  "summary": "A pocket-size electronic deduction game where lights give clues as you guess a hidden four-color code in seven moves or fewer. It has 100 easy and 500 advanced levels, plus a two-player mode where one person sets the code.",
+  "highlights": [
+   "600 levels: 100 easy, 500 advanced",
+   "Solo or two-player mode",
+   "Mute mode for quiet play"
+  ],
+  "skills": [
+   "Deductive reasoning",
+   "Logic",
+   "Patience",
+   "Working memory"
+  ],
+  "considerations": [
+   "Needs 2 AA batteries, not included",
+   "Sold by GiiKER (shipped by Amazon), not by Amazon itself"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Birthday",
+   "Rainy Day"
+  ],
+  "editorPick": false,
+  "source": "https://www.amazon.com/dp/B0DZ2L6QWL (listed in PCPartsGeek 13 Christmas Coding Board Game Gift Ideas 2026: https://pcpartsgeek.com/christmas-coding-board-game-gift-ideas/; NAPPA Award review: https://www.nappaawards.com/product/giiker-super-decoder/)",
+  "mfrUrl": "https://www.giiker.com/products/super-decoder",
+  "imageSourceUrl": "https://www.giiker.com/cdn/shop/files/000_f069f3f2-2419-40ca-9050-476b6fd95a40.png",
+  "listPrice": 49.99,
+  "glance": {
+   "batteries": "required",
+   "batteryNote": "2 AA batteries, not included",
+   "adultHelp": "minimal",
+   "playStyle": "either",
+   "bestFor": "like Mastermind-style puzzles and games on the go",
+   "inTheBox": "Handheld Super Decoder console"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/giiker-super-decoder.webp"
+ },
+ {
+  "id": "learning-resources-stem-explorers-domino-dash",
+  "title": "Learning Resources STEM Explorers Domino Dash",
+  "brand": "Learning Resources",
+  "asin": "B09SVLPNGF",
+  "ageMin": 5,
+  "ageMax": 10,
+  "categories": [
+   "Engineering",
+   "Science"
+  ],
+  "priceBand": "$",
+  "tagline": "Domino run set with a slide, spinning gates and 10 challenge cards",
+  "summary": "A 59-piece set of 45 dominoes plus obstacle pieces such as a slide, cup and spinning gates for building chain-reaction runs. Ten double-sided challenge cards set building goals before kids design their own runs.",
+  "highlights": [
+   "45 dominoes in two sizes",
+   "14 obstacle pieces including slide and gates",
+   "10 double-sided challenge cards"
+  ],
+  "skills": [
+   "Cause and effect",
+   "Force and motion",
+   "Planning",
+   "Fine motor control"
+  ],
+  "considerations": [
+   "Runs take patience to set up and knock over by accident",
+   "Smaller piece count than full domino sets"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Stocking Stuffer",
+   "Birthday",
+   "Rainy Day"
+  ],
+  "editorPick": false,
+  "source": "https://www.amazon.com/dp/B09SVLPNGF (listed in Sentinel Mission 11 Christmas STEM Gift Ideas Under $25 for 2026: https://sentinelmission.org/buying-guides/christmas-stem-gift-ideas-under-25/)",
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "minimal",
+   "playStyle": "either",
+   "bestFor": "love knocking things down and building chain reactions",
+   "inTheBox": "45 dominoes, 14 obstacle pieces, 10 challenge cards"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active"
+ },
+ {
+  "id": "playmonster-set-card-game",
+  "title": "SET: The Family Game of Visual Perception",
+  "brand": "PlayMonster",
+  "asin": "B00000IV34",
+  "ageMin": 6,
+  "ageMax": null,
+  "categories": [
+   "Math & Logic",
+   "Games & Puzzles"
+  ],
+  "priceBand": "$",
+  "tagline": "81-card pattern game: spot three cards that are all alike or all different",
+  "summary": "Players race to find SETs of three cards where each feature (color, shape, number, shading) is either all the same or all different. There are no turns and no luck, and it can also be played solo.",
+  "highlights": [
+   "81 cards, about 20-minute games",
+   "Works solo or with a group",
+   "Kids can compete fairly with adults"
+  ],
+  "skills": [
+   "Pattern recognition",
+   "Visual perception",
+   "Logical reasoning"
+  ],
+  "considerations": [
+   "Fast pace can frustrate younger players at first",
+   "Amazon listing says 8+; PlayMonster says 6+"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Stocking Stuffer",
+   "Birthday",
+   "Rainy Day"
+  ],
+  "editorPick": false,
+  "source": "https://www.amazon.com/dp/B00000IV34 (reviewed in What Do We Do All Day, Game of the Month: SET Card Game: https://www.whatdowedoallday.com/set-card-game/)",
+  "mfrUrl": "https://www.playmonster.com/product/set/",
+  "imageSourceUrl": "https://www.playmonster.com/wp-content/uploads/2019/09/1000_Set-pkg-str8.png",
+  "listPrice": 13.99,
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "minimal",
+   "playStyle": "either",
+   "bestFor": "like quick brain games the whole family can play",
+   "inTheBox": "81 cards, rules"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/playmonster-set-card-game.webp"
+ },
+ {
+  "id": "thinkfun-laser-maze",
+  "title": "ThinkFun Laser Maze (Class 1)",
+  "brand": "ThinkFun",
+  "asin": "B071X6YSJZ",
+  "ageMin": 8,
+  "ageMax": null,
+  "categories": [
+   "Science",
+   "Math & Logic",
+   "Games & Puzzles"
+  ],
+  "priceBand": "$$",
+  "tagline": "Aim a real Class 1 laser with mirrors and splitters through 60 puzzles",
+  "summary": "A single-player logic game where you place mirrors, beam-splitters and blockers on a grid to steer a real Class 1 laser to the targets. Its 60 challenge cards run from beginner to expert.",
+  "highlights": [
+   "Real Class 1 laser",
+   "60 challenges, beginner to expert",
+   "2 LR44 batteries included"
+  ],
+  "skills": [
+   "Spatial reasoning",
+   "Planning",
+   "Basic optics",
+   "Persistence"
+  ],
+  "considerations": [
+   "Single-player game",
+   "Small tokens are easy to lose"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Birthday",
+   "Rainy Day"
+  ],
+  "editorPick": true,
+  "source": "https://www.amazon.com/dp/B071X6YSJZ (listed in Fredericksburg Moms 250+ Christmas Gifts for Kids in 2026: https://fredericksburgmoms.com/christmas-gift-guide/)",
+  "mfrUrl": "https://www.ravensburger.us/en-US/products/games/thinkfun/laser-maze-44001014",
+  "listPrice": 39.99,
+  "glance": {
+   "batteries": "included",
+   "batteryNote": "2 LR44 button cells, included",
+   "adultHelp": "minimal",
+   "playStyle": "solo",
+   "bestFor": "like puzzles with a bit of real science in them",
+   "inTheBox": "Game grid, laser, 11 tokens, 60 challenge cards"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20"
+ },
+ {
+  "id": "thames-kosmos-structural-engineering-bridges-skyscrapers",
+  "title": "Thames & Kosmos Structural Engineering: Bridges & Skyscrapers",
+  "brand": "Thames & Kosmos",
+  "asin": "B06VT7WQPH",
+  "ageMin": 8,
+  "ageMax": 14,
+  "categories": [
+   "Engineering",
+   "Building"
+  ],
+  "priceBand": "$$",
+  "tagline": "323-piece kit for building bridges and towers up to 20 inches tall",
+  "summary": "Kids build 20 models, from trusses to five bridge types and skyscrapers, while learning about tension, compression, shear and bending. A 36-page color manual walks through each experiment.",
+  "highlights": [
+   "323 pieces, 20 model experiments",
+   "Five bridge types plus skyscrapers",
+   "Models up to 20 inches tall"
+  ],
+  "skills": [
+   "Structural engineering basics",
+   "Following diagrams",
+   "Forces and loads",
+   "Spatial reasoning"
+  ],
+  "considerations": [
+   "Many small connectors to sort",
+   "Bigger builds take an hour or more"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Birthday",
+   "Classroom",
+   "Rainy Day"
+  ],
+  "editorPick": true,
+  "source": "https://www.amazon.com/dp/B06VT7WQPH (listed in Fredericksburg Moms 250+ Christmas Gifts for Kids in 2026: https://fredericksburgmoms.com/christmas-gift-guide/)",
+  "mfrUrl": "https://www.thamesandkosmos.com/products/structural-engineering-bridges-skyscrapers",
+  "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/625414-StructuralEng-model1.jpg?v=1775144580",
+  "listPrice": 49.95,
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "some",
+   "playStyle": "either",
+   "bestFor": "want to know how bridges and tall buildings stay up",
+   "inTheBox": "323 building pieces, 36-page manual"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/thames-kosmos-structural-engineering-bridges-skyscrapers.webp"
+ },
+ {
+  "id": "thinkfun-hacker-cybersecurity-coding-game",
+  "title": "ThinkFun Hacker Cybersecurity Coding Game",
+  "brand": "ThinkFun",
+  "asin": "B07FXYJ5BC",
+  "ageMin": 10,
+  "ageMax": null,
+  "categories": [
+   "Coding",
+   "Math & Logic",
+   "Games & Puzzles"
+  ],
+  "priceBand": "$$",
+  "tagline": "Board-based coding puzzles: program moves to steal data past a security grid",
+  "summary": "A single-player logic game where you lay out movement and platform tiles to program a path through a network grid. It has 40 challenges with three phases each, for 120 puzzles.",
+  "highlights": [
+   "120 coding puzzles",
+   "No screen or app needed",
+   "Solution booklet included"
+  ],
+  "skills": [
+   "Sequencing",
+   "Programming logic",
+   "Planning",
+   "Debugging"
+  ],
+  "considerations": [
+   "Single-player game",
+   "Rules take a few reads to click"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Birthday",
+   "Rainy Day"
+  ],
+  "editorPick": false,
+  "source": "https://www.amazon.com/dp/B07FXYJ5BC (listed in PCPartsGeek 13 Christmas Coding Board Game Gift Ideas 2026: https://pcpartsgeek.com/christmas-coding-board-game-gift-ideas/)",
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "minimal",
+   "playStyle": "solo",
+   "bestFor": "are curious about coding and hacking without a screen",
+   "inTheBox": "Game grid, control panel, tiles and tokens, challenge and solution booklets"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active"
+ },
+ {
+  "id": "carson-microflip-pocket-microscope",
+  "title": "Carson MicroFlip 100x-250x Pocket Microscope (MP-250)",
+  "brand": "Carson",
+  "asin": "B015MS8O48",
+  "ageMin": 8,
+  "ageMax": null,
+  "categories": [
+   "Science",
+   "Nature"
+  ],
+  "priceBand": "$",
+  "tagline": "Pocket microscope, 100x-250x, with LED and UV lights and a flip-down slide base",
+  "summary": "A handheld microscope with 100x to 250x zoom, LED and UV lighting, and a flip-down base that holds a slide. It includes a smartphone clip for taking photos, a starter slide and a wrist strap.",
+  "highlights": [
+   "100x-250x zoom",
+   "LED and UV lights",
+   "Smartphone photo clip included"
+  ],
+  "skills": [
+   "Observation",
+   "Scientific curiosity",
+   "Using a microscope"
+  ],
+  "considerations": [
+   "Needs 1 AA battery, not included",
+   "Small field of view takes practice to focus"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Stocking Stuffer",
+   "Birthday"
+  ],
+  "editorPick": false,
+  "source": "https://www.amazon.com/dp/B015MS8O48 (listed in Sentinel Mission 11 Christmas STEM Gift Ideas Under $25 for 2026: https://sentinelmission.org/buying-guides/christmas-stem-gift-ideas-under-25/)",
+  "mfrUrl": "https://carson.com/products/microflip-100x-250x-led-uv-high-power-pocket-microscope-includes-smartphone-adapter-clip-for-digiscoping-mp-250",
+  "imageSourceUrl": "https://cdn.shopify.com/s/files/1/1025/6456/0977/files/MP-250_alt06.jpg?v=1784054372",
+  "listPrice": 19.99,
+  "glance": {
+   "batteries": "required",
+   "batteryNote": "1 AA battery, not included",
+   "adultHelp": "some",
+   "playStyle": "solo",
+   "bestFor": "like looking at bugs, leaves and everyday things up close",
+   "inTheBox": "Microscope, smartphone clip, starter slide, wrist strap"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/carson-microflip-pocket-microscope.webp"
+ },
+ {
+  "id": "kosmos-exit-the-abandoned-cabin",
+  "title": "EXIT: The Game - The Abandoned Cabin",
+  "brand": "Thames & Kosmos",
+  "asin": "B06WP2G52Z",
+  "ageMin": 12,
+  "ageMax": null,
+  "categories": [
+   "Games & Puzzles",
+   "Math & Logic"
+  ],
+  "priceBand": "$",
+  "tagline": "Escape-room game in a box: solve riddles to get out of a locked cabin",
+  "summary": "A card-based escape-room game for 1 to 4 players in which you crack codes and solve riddles to escape a locked cabin in about one to two hours. It won the Kennerspiel des Jahres and is rated 2.5 of 5 for difficulty.",
+  "highlights": [
+   "1 to 4 players, 1-2 hours",
+   "Kennerspiel des Jahres winner",
+   "Fits in a stocking"
+  ],
+  "skills": [
+   "Deduction",
+   "Lateral thinking",
+   "Teamwork"
+  ],
+  "considerations": [
+   "Single use: you fold, mark and tear the materials",
+   "Puzzles are hard for kids under 12 without adult help"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Stocking Stuffer",
+   "Rainy Day"
+  ],
+  "editorPick": false,
+  "source": "https://www.amazon.com/dp/B06WP2G52Z (#1 pick in CurioRank Best At-Home Escape Room Games 2026: https://www.curiorank.com/blog/best-at-home-escape-room-games-2026)",
+  "mfrUrl": "https://www.thamesandkosmos.com/products/exit-abandoned-cabin",
+  "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/products/Web_0002_692681_exitac_3dbox.jpg?v=1679950213",
+  "listPrice": 17.95,
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "minimal",
+   "playStyle": "together",
+   "bestFor": "love escape rooms, riddles and family game nights",
+   "inTheBox": "Single-use escape-room game: cards, booklet and puzzle materials"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/kosmos-exit-the-abandoned-cabin.webp"
+ },
+ {
+  "id": "hanayama-cast-infinity-puzzle",
+  "title": "Hanayama Cast Infinity Metal Puzzle (Level 6)",
+  "brand": "Hanayama",
+  "asin": "B01MZE341P",
+  "ageMin": 12,
+  "ageMax": null,
+  "categories": [
+   "Games & Puzzles",
+   "Math & Logic"
+  ],
+  "priceBand": "$",
+  "tagline": "Two cast-metal loops shaped like an 8: take them apart and put them back",
+  "summary": "A Japanese cast-metal take-apart puzzle by designer Vesa Timonen, made of two interlocked rings in a figure-eight shape. It is rated level 6 of 6 and sold in the US by BePuzzled.",
+  "highlights": [
+   "Solid cast metal",
+   "Rated level 6 of 6",
+   "Doubles as a desk object"
+  ],
+  "skills": [
+   "Spatial reasoning",
+   "Persistence",
+   "Mechanical insight"
+  ],
+  "considerations": [
+   "Level 6 is hard; some solvers will need hours",
+   "Small enough to lose; keep the pieces together when solving"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Stocking Stuffer",
+   "Birthday"
+  ],
+  "editorPick": false,
+  "source": "https://www.amazon.com/dp/B01MZE341P (picked in Austin Gallery Best Mechanical Puzzles for Adults 2026: https://www.austingallery.org/blog/best-mechanical-puzzles-2026)",
+  "mfrUrl": "https://www.universitygames.com/hanayamapuzzles/infinity",
+  "imageSourceUrl": "https://static.wixstatic.com/media/da487c_efe59e51a39c413e8284e564917eef06~mv2.jpg",
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "minimal",
+   "playStyle": "solo",
+   "bestFor": "like a tough brainteaser they can carry anywhere",
+   "inTheBox": "Two-piece cast metal puzzle"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "image": "/products/hanayama-cast-infinity-puzzle.webp"
+ },
+ {
+  "id": "celestron-cometron-7x50-binoculars",
+  "title": "Celestron Cometron 7x50 Astronomy Binoculars",
+  "brand": "Celestron",
+  "asin": "B00DV6SI3Q",
+  "ageMin": 10,
+  "ageMax": null,
+  "categories": [
+   "Space",
+   "Nature"
+  ],
+  "priceBand": "$$",
+  "tagline": "Wide-field 7x50 binoculars for the Moon, star clusters and comets",
+  "summary": "Entry-level astronomy binoculars with 50mm multi-coated lenses and a wide 6.6 degree field of view for scanning the night sky. They also work for birding and have a tripod socket (adapter sold separately).",
+  "highlights": [
+   "7x magnification, 50mm lenses",
+   "Wide field for sweeping the sky",
+   "Celestron limited lifetime warranty"
+  ],
+  "skills": [
+   "Finding constellations",
+   "Observation",
+   "Patience"
+  ],
+  "considerations": [
+   "Heavier than daytime binoculars; a tripod adapter helps",
+   "Not age-rated by Celestron; younger kids may find them heavy"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Birthday"
+  ],
+  "editorPick": true,
+  "source": "https://www.amazon.com/dp/B00DV6SI3Q (Space.com review: https://www.space.com/celestron-cometron-7x50-binoculars-review)",
+  "mfrUrl": "https://www.celestron.com/products/cometron-7x50mm-porro-binoculars",
+  "imageSourceUrl": "https://cdn.shopify.com/s/files/1/1935/4371/files/71198_Cometron_Binos_7x50_1.jpg?v=1784757733",
+  "listPrice": 47.95,
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "minimal",
+   "playStyle": "either",
+   "bestFor": "want to start stargazing without a big telescope",
+   "inTheBox": "7x50 binoculars (tripod adapter not included)"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/celestron-cometron-7x50-binoculars.webp"
  }
 ]
