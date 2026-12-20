@@ -1653,3 +1653,9 @@ body { padding-bottom: calc(var(--tab-h) + var(--tray-h)); }
 .countdown.is-festive::after { background: #1f9d55; opacity: .4; }
 .sleeps { margin: 0 0 14px; text-align: center; color: #dfe6f2; font-weight: 600; }
 .sleeps b { display: block; font: 800 clamp(3.4rem, 12vw, 5rem)/1 var(--font-display); color: #fff; text-shadow: 0 0 30px rgb(255 77 79 / .55); }
+
+/* Every heart button wears a Santa hat for the season (not the slim buy-bar one). */
+:root[data-season] .card .save-btn { top: 18px; }
+:root[data-season] .pdp-media .save-btn { top: 26px !important; }
+:root[data-season] .save-btn:not(.mbb-save)::before { content: ''; position: absolute; left: -10%; top: -36%; width: 115%; height: 75%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='30' viewBox='0 0 46 30'%3E%3Cdefs%3E%3ClinearGradient id='h' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff4d4f'/%3E%3Cstop offset='1' stop-color='%23c3161c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M6 23C6.5 11 14 3 25 3C32 3 37.5 6.5 41 12L32 22Z' fill='url(%23h)'/%3E%3Cpath d='M25 3C32 3 37.5 6.5 41 12L38 14C35.5 9.5 31 6.5 25 6Z' fill='%23000' opacity='.13'/%3E%3Crect x='2.5' y='19.5' width='34' height='9' rx='4.5' fill='%23fff' stroke='%23dfe6ef' stroke-width='1'/%3E%3Ccircle cx='41' cy='13.5' r='4.6' fill='%23fff' stroke='%23dfe6ef' stroke-width='1'/%3E%3C/svg%3E") no-repeat center / contain; transform: rotate(-10deg); pointer-events: none; }
