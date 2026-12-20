@@ -23,6 +23,7 @@ uniform float uMouseOn;    // 0..1 eased presence
 uniform vec4  uPulse[4];   // xy = px origin, z = start time, w = active
 uniform float uScroll;     // px
 uniform float uCell;       // trace grid size in px
+uniform float uFestive;    // 1 during the holiday season: Christmas-light colors + snow
 
 float h21(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
 float h11(float x) { return fract(sin(x * 91.17) * 43758.5453); }
@@ -34,11 +35,31 @@ float noise(vec2 p) {
 }
 
 vec3 palette(float k) {
+  // Holidays: a string of Christmas lights (red, gold, green, icy white).
+  if (uFestive > 0.5) {
+    if (k < 0.25) return vec3(1.00, 0.25, 0.28);
+    if (k < 0.50) return vec3(1.00, 0.78, 0.24);
+    if (k < 0.75) return vec3(0.18, 0.85, 0.45);
+    return vec3(0.80, 0.90, 1.00);
+  }
   // Logo colors: sun, flame, leaf, electric blue.
   if (k < 0.25) return vec3(1.00, 0.73, 0.08);
   if (k < 0.50) return vec3(0.95, 0.42, 0.11);
   if (k < 0.75) return vec3(0.18, 0.75, 0.40);
   return vec3(0.25, 0.55, 1.00);
+}
+
+// One layer of falling snow: at most one soft flake per grid cell, drifting
+// side to side. y is up in GL, so adding time to y makes flakes fall.
+float snow(vec2 frag, float scale, float speed, float size, float seed) {
+  vec2 q = frag / scale;
+  q.y += uTime * speed;
+  q.x += sin(uTime * 0.6 + q.y * 0.8 + seed) * 0.25;
+  vec2 c = floor(q), f = fract(q);
+  float r = h21(c + seed);
+  vec2 o = vec2(h21(c + seed + 3.1), h21(c + seed + 7.3)) * 0.6 + 0.2;
+  float flake = 1.0 - smoothstep(size * 0.45, size, length(f - o));
+  return flake * step(r, 0.42) * (0.55 + r);
 }
 
 // Is the edge from cell c to its +x (axis=0) or +y (axis=1) neighbour a trace?
@@ -105,6 +126,14 @@ void main() {
   col += vec3(0.30, 0.50, 1.00) * near * 0.10;                // soft halo
   col += vec3(1.00, 0.80, 0.40) * ring * 0.08;
 
+  // Snow: three depths, nearer flakes bigger and faster.
+  if (uFestive > 0.5) {
+    float s = snow(frag, 120.0, 0.55, 0.035, 0.0) * 0.85
+            + snow(frag, 74.0, 0.42, 0.040, 11.0) * 0.55
+            + snow(frag, 46.0, 0.30, 0.045, 23.0) * 0.32;
+    col += vec3(0.92, 0.95, 1.0) * s;
+  }
+
   // Vignette + fine grain.
   float vig = smoothstep(1.25, 0.25, length(uv - vec2(0.5, 0.55)));
   col *= mix(0.55, 1.0, vig);
@@ -160,6 +189,7 @@ export function mountCircuitField(canvas: HTMLCanvasElement) {
   const U = (n: string) => gl.getUniformLocation(prog, n);
   const uRes = U('uRes'), uTime = U('uTime'), uMouse = U('uMouse'), uMouseOn = U('uMouseOn');
   const uPulse = U('uPulse'), uScroll = U('uScroll'), uCell = U('uCell');
+  gl.uniform1f(U('uFestive'), document.documentElement.dataset.season ? 1 : 0);
 
   // Quality tiers. Phones start lighter; the frame-time monitor below steps
   // down further on devices that struggle, ending at a single still frame.

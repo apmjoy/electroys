@@ -1,25 +1,28 @@
 ---
-// Seasonal band. Picks the next gifting moment at build time; the client
-// script keeps the clock live. A weekly scheduled rebuild keeps it current.
+// Seasonal band. Follows the season in src/lib/season.ts: a festive countdown
+// before Christmas, a greeting on the day, a "gift card" nudge until Jan 6,
+// and a birthday band the rest of the year. The daily rebuild keeps it current;
+// the client script keeps the clock live.
 import Icon from './Icon.astro';
+import { season } from '../lib/season';
 
 const now = new Date();
-const y = now.getFullYear();
-const events = [
-  { name: 'Christmas', date: new Date(`${y}-12-25T00:00:00-06:00`), from: new Date(`${y}-10-01T00:00:00-06:00`), copy: 'Shop early for the best selection and delivery before the big day.' },
-  { name: 'Christmas', date: new Date(`${y + 1}-12-25T00:00:00-06:00`), from: new Date(`${y + 1}-10-01T00:00:00-06:00`), copy: 'Shop early for the best selection and delivery before the big day.' },
-];
-const upcoming = events.find((e) => now >= e.from && now < e.date);
-const target = upcoming?.date ?? null;
+const adventDay = now.getMonth() === 11 && now.getDate() <= 24 ? now.getDate() : 0;
+const lastMinute = season?.phase === 'christmas' && season.sleeps <= 7;
 ---
-{upcoming ? (
+{season?.phase === 'christmas' && season.sleeps > 0 ? (
   <section class="section-tight">
     <div class="container">
-      <div class="countdown reveal" data-countdown={target!.toISOString()}>
+      <div class="countdown is-festive reveal" data-countdown={season.christmas.toISOString()}>
+        <div class="lights" aria-hidden="true"><i></i><i></i></div>
         <div>
-          <span class="eyebrow">Holiday {target!.getFullYear()}</span>
-          <h2>Gifts that make kids think, not just unwrap.</h2>
-          <p style="margin-bottom:20px">{upcoming.copy} Our holiday guide has picks for every age and budget, from stocking stuffers to the big gift.</p>
+          <span class="eyebrow">Christmas {season.christmas.getFullYear()}</span>
+          <h2>{lastMinute ? 'Last-minute gifts that still feel thoughtful.' : 'Gifts that make kids think, not just unwrap.'}</h2>
+          <p style="margin-bottom:20px">
+            {lastMinute
+              ? 'There’s still time. Amazon offers Same-Day Delivery on millions of items through Christmas Eve in many US cities, so look for “Arrives before Christmas” on the Amazon page before you order. If it won’t make it, wrap a printed photo of the gift with a note.'
+              : 'Shop early for the best selection and delivery before the big day. Our holiday guide has picks for every age and budget, from stocking stuffers to the big gift.'}
+          </p>
           <div class="hero-actions" style="margin:0">
             <a href="/gifts/holiday-gift-guide/" class="btn btn-light btn-lg">Open the gift guide <Icon name="arrow" class="icon icon-arrow" /></a>
           </div>
@@ -27,16 +30,52 @@ const target = upcoming?.date ?? null;
             <a href="/gifts/stocking-stuffers/">Stocking stuffers</a>
             <a href="/gifts/gifts-under-50/">Under $50</a>
             <a href="/gifts/gifts-for-teens/">For teens</a>
+            {adventDay > 0 && <a href="/advent/">Advent door {adventDay} is open</a>}
           </div>
         </div>
         <div>
-          <div class="countdown-clock" aria-label={`Time until ${upcoming.name}`}>
+          <p class="sleeps"><b>{season.sleeps}</b> {season.sleeps === 1 ? 'sleep' : 'sleeps'} till Christmas</p>
+          <div class="countdown-clock" aria-label="Time until Christmas">
             <div><b data-cd="d">--</b><span>Days</span></div>
             <div><b data-cd="h">--</b><span>Hours</span></div>
             <div><b data-cd="m">--</b><span>Mins</span></div>
             <div><b data-cd="s">--</b><span>Secs</span></div>
           </div>
-          <p style="margin:14px 0 0;font-size:.85rem;color:#9fb0cc;text-align:center">until {upcoming.name}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+) : season ? (
+  <section class="section-tight">
+    <div class="container">
+      <div class="countdown is-festive reveal">
+        <div class="lights" aria-hidden="true"><i></i><i></i></div>
+        <div>
+          {season.phase === 'christmas' ? (
+            <>
+              <span class="eyebrow">Merry Christmas</span>
+              <h2>Happy building, from all of us at Electroys.</h2>
+              <p style="margin-bottom:20px">New kit under the tree? Our guides help you get it running, and the little games are perfect for the lull after lunch.</p>
+              <div class="hero-actions" style="margin:0">
+                <a href="/play/" class="btn btn-light btn-lg">Play a quick game <Icon name="arrow" class="icon icon-arrow" /></a>
+              </div>
+            </>
+          ) : (
+            <>
+              <span class="eyebrow">Happy New Year</span>
+              <h2>Got a gift card? Turn it into something they’ll build.</h2>
+              <p style="margin-bottom:20px">Holiday cash and Amazon gift cards go further on a kit that gets used all year. Here’s where to start.</p>
+              <div class="hero-actions" style="margin:0">
+                <a href="/shop/?pick=true" class="btn btn-light btn-lg">See the editor’s picks <Icon name="arrow" class="icon icon-arrow" /></a>
+              </div>
+            </>
+          )}
+        </div>
+        <div class="countdown-links">
+          <a href="/finder/">Kit Finder</a>
+          <a href="/gifts/gifts-under-25/">Under $25</a>
+          <a href="/gifts/gifts-under-50/">Under $50</a>
+          <a href="/gifts/gifts-for-teens/">For teens</a>
         </div>
       </div>
     </div>

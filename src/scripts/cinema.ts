@@ -10,6 +10,8 @@ const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 /* Decoding labels: circuit glyphs resolve into text, left to right ----------------- */
 const GLYPHS = '01<>/\\{}[]#*+=⌁▮▯';
 function scramble(el: HTMLElement) {
+  // Labels that wrap onto two lines would collapse to one while decoding: leave them.
+  if (el.getBoundingClientRect().height > (parseFloat(getComputedStyle(el).lineHeight) || 16) * 1.6) return;
   const text = el.dataset.text ?? el.textContent ?? '';
   el.dataset.text = text;
   // Lock the width so changing glyphs never nudge neighboring content.

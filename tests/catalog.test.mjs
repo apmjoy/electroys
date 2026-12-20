@@ -109,3 +109,20 @@ test('circuit puzzle: every level is solvable and never starts solved', () => {
     }
   }
 });
+
+import { seasonFor } from '../src/lib/season.ts';
+
+test('the holiday theme switches on and off on time (US Central)', () => {
+  const at = (iso) => seasonFor(new Date(iso));
+  assert.equal(at('2026-11-19T12:00:00-06:00'), null);
+  assert.equal(at('2026-11-20T00:00:00-06:00')?.phase, 'christmas');
+  // The daily rebuild runs at 10:00 UTC: on Dec 20 that's 5 sleeps till Christmas.
+  assert.equal(at('2026-12-20T10:00:00Z')?.sleeps, 5);
+  assert.equal(at('2026-12-24T10:00:00Z')?.sleeps, 1);
+  assert.deepEqual([at('2026-12-25T10:00:00Z')?.phase, at('2026-12-25T10:00:00Z')?.sleeps], ['christmas', 0]);
+  assert.equal(at('2026-12-26T10:00:00Z')?.phase, 'newyear');
+  assert.equal(at('2027-01-01T03:00:00Z')?.phase, 'newyear'); // still Dec 31 in Texas
+  assert.equal(at('2027-01-06T23:00:00-06:00')?.phase, 'newyear');
+  assert.equal(at('2027-01-07T00:00:00-06:00'), null);
+  assert.equal(at('2027-06-01T12:00:00Z'), null);
+});

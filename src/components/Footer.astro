@@ -1,5 +1,6 @@
 ---
 import Wordmark from './Wordmark.astro';
+import { season } from '../lib/season';
 import { AGE_BANDS, INTERESTS } from '../lib/taxonomy';
 import { GIFT_GUIDES } from '../lib/gifts';
 const year = new Date().getFullYear();
@@ -8,7 +9,7 @@ const year = new Date().getFullYear();
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="/" class="logo"><img src="/logo.svg" alt="" width="40" height="40" /><Wordmark /></a>
+        <a href="/" class="logo"><img src={season ? '/logo-holiday.svg' : '/logo.svg'} alt="" width="40" height="40" /><Wordmark /></a>
         <p>Hand-picked STEM kits and brain-building gifts for curious kids, teens and young adults. Explore. Build. Learn. Play.</p>
       </div>
       <div>

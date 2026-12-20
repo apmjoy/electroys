@@ -4922,5 +4922,329 @@
    "bestFor": "have finished a starter kit and want new projects",
    "inTheBox": "Book with 65 projects; Arduino and parts sold separately"
   }
+ },
+ {
+  "id": "snap-circuits-snap-and-draw",
+  "title": "Snap Circuits Snap & Draw",
+  "brand": "Snap Circuits",
+  "asin": "B0G67DPMKQ",
+  "ageMin": 4,
+  "ageMax": null,
+  "categories": [
+   "Electronics",
+   "Art & Design",
+   "Science"
+  ],
+  "priceBand": "$",
+  "tagline": "Color a scene, snap a sound circuit, and hear the drawing come alive",
+  "summary": "Kids color one of four scenes (beach, savanna, jungle or farm) and its pop-out pieces, then snap together a simple Snap Circuits sound module. They lay the finished art over the circuit, switch it on, and it plays sounds that match the scene.",
+  "highlights": [
+   "Four scenes to color, with 3-D pop-out pieces",
+   "Real Snap Circuits parts, no tools or soldering",
+   "Kids can draw their own scene for the circuit"
+  ],
+  "skills": [
+   "Simple circuits",
+   "Fine motor skills",
+   "Following steps",
+   "Creativity"
+  ],
+  "considerations": [
+   "Needs 2 AA batteries, not included",
+   "One sound circuit and four scenes, so it's a short project, not a big kit"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Stocking Stuffer",
+   "Birthday"
+  ],
+  "editorPick": true,
+  "source": "https://www.amazon.com/dp/B0G67DPMKQ (linked from The Toy Insider's Top 15 STEM Toys for Little Learners, Aug 2026: https://thetoyinsider.com/top-stem-toys-2026)",
+  "mfrUrl": "https://shop.elenco.com/consumers/snap-draw.html",
+  "imageSourceUrl": "https://shop.elenco.com/pub/media/catalog/product/f/r/front_panel_1.png",
+  "listPrice": 29.99,
+  "glance": {
+   "batteries": "required",
+   "batteryNote": "2 AA, not included",
+   "adultHelp": "some",
+   "playStyle": "either",
+   "bestFor": "love to draw and want their pictures to make sounds",
+   "inTheBox": "4 scenes to color, pop-out pieces, Snap Circuits sound module parts"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/snap-circuits-snap-and-draw.webp"
+ },
+ {
+  "id": "national-geographic-mammoth-dissection-kit",
+  "title": "National Geographic Mammoth Dissection Kit",
+  "brand": "National Geographic",
+  "asin": "B0H2C6BW95",
+  "ageMin": 6,
+  "ageMax": null,
+  "categories": [
+   "Science"
+  ],
+  "priceBand": "$",
+  "tagline": "Dig 17 glow-in-the-dark bones out of a foot-long mammoth, then build it",
+  "summary": "Kids use the included tools to dissect a synthetic mammoth nearly a foot long and pull out 17 glow-in-the-dark replica bones. The bones assemble into a skeleton about 12 inches long, and a full-color guide covers mammoth anatomy, Ice Age habitats and extinction.",
+  "highlights": [
+   "Nearly 1-foot synthetic mammoth to dissect",
+   "17 glow bones build a 12-inch skeleton",
+   "Ice Age learning guide included"
+  ],
+  "skills": [
+   "Anatomy basics",
+   "Fine motor control",
+   "Following a guide",
+   "Earth history"
+  ],
+  "considerations": [
+   "The dig happens once; after that it's a display skeleton",
+   "Small parts, so keep it away from younger siblings"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Stocking Stuffer",
+   "Birthday"
+  ],
+  "editorPick": false,
+  "source": "https://www.amazon.com/dp/B0H2C6BW95 (linked from TODAY's Amazon top toys 2026: https://www.today.com/shop/amazon-top-toys-2026-rcna596578 and Shop TODAY Best Toy Awards 2026, Best STEM Activity Kit: https://www.today.com/shop/shop-today-best-toy-awards-2026-rcna599909)",
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "some",
+   "playStyle": "either",
+   "bestFor": "love dinosaurs, fossils and gross-but-cool science",
+   "inTheBox": "Synthetic mammoth with 17 glow bones, dissection tools, learning guide"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active"
+ },
+ {
+  "id": "smartivity-solar-system",
+  "title": "Smartivity Solar System Model Kit",
+  "brand": "Smartivity",
+  "asin": "B0FNDDRLZ2",
+  "ageMin": 8,
+  "ageMax": 14,
+  "categories": [
+   "Space",
+   "Engineering",
+   "Building"
+  ],
+  "priceBand": "$",
+  "tagline": "Build a wooden solar system and turn a crank to send 8 planets orbiting",
+  "summary": "Kids assemble a wooden model of the solar system, then turn a hand crank that drives a gear train to move the eight planets around the Sun. Eight planet fact cards and a spinner turn the finished model into a quiz game.",
+  "highlights": [
+   "Hand-crank gear drive, no batteries",
+   "Pre-colored planets, no painting needed",
+   "8 planet fact cards plus a spinner game"
+  ],
+  "skills": [
+   "Gears and mechanisms",
+   "Astronomy basics",
+   "Following instructions",
+   "Patience"
+  ],
+  "considerations": [
+   "Engineered-wood parts and rubber bands; younger kids may need help with the build",
+   "Orbits are gear-driven for show, not to scale"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Stocking Stuffer",
+   "Birthday"
+  ],
+  "editorPick": false,
+  "source": "https://www.amazon.com/dp/B0FNDDRLZ2 (linked from Purdue INSPIRE 2026 Engineering Gift Guide: https://engineering.purdue.edu/INSPIRE/engineering-gift-guide/2026/gifts/solar-system)",
+  "mfrUrl": "https://smartivity.com/products/solar-system",
+  "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0731/5593/6551/files/solar-system-catalog-3.png",
+  "listPrice": 29.99,
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "some",
+   "playStyle": "either",
+   "bestFor": "love space and like seeing how gears make things move",
+   "inTheBox": "Wooden model parts, pre-colored planets, rubber bands, 8 fact cards, spinner"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/smartivity-solar-system.webp"
+ },
+ {
+  "id": "thames-kosmos-orbital-maze",
+  "title": "Thames & Kosmos Orbital Maze",
+  "brand": "Thames & Kosmos",
+  "asin": "B0GDS1FFHH",
+  "ageMin": 8,
+  "ageMax": null,
+  "categories": [
+   "Engineering",
+   "Space",
+   "Building"
+  ],
+  "priceBand": "$$",
+  "tagline": "Build a spinning 3D space-station maze, then steer a marble to the capsule",
+  "summary": "Kids build three maze modules that click into a spherical base, then turn two thumb-wheel handles to tilt the whole thing and guide a metal marble to the Mission Capsule. Modules swap out for new challenges, and the 195-piece set comes with a 44-page manual.",
+  "highlights": [
+   "Build-it-first 3D maze, 195 pieces",
+   "Swappable modules change the difficulty",
+   "No batteries or screens needed"
+  ],
+  "skills": [
+   "Spatial reasoning",
+   "Hand-eye coordination",
+   "Following technical instructions",
+   "Persistence"
+  ],
+  "considerations": [
+   "Box is marked 8+ and 12+; younger builders will likely need help with assembly",
+   "Once built, it's a one-player puzzle"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Birthday"
+  ],
+  "editorPick": true,
+  "source": "https://www.amazon.com/dp/B0GDS1FFHH (linked from Purdue INSPIRE 2026 Engineering Gift Guide: https://engineering.purdue.edu/INSPIRE/engineering-gift-guide/2026/gifts/orbital-maze)",
+  "mfrUrl": "https://www.thamesandkosmos.com/products/orbital-3d-maze",
+  "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0104/6331/3977/files/620404-OrbitalMaze-3Dbox-Front.jpg",
+  "listPrice": 34.95,
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "some",
+   "playStyle": "solo",
+   "bestFor": "love marble runs, mazes and puzzles they build themselves",
+   "inTheBox": "195 parts, metal marble, lubricant, 44-page manual"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/thames-kosmos-orbital-maze.webp"
+ },
+ {
+  "id": "chompshop-chompsaw",
+  "title": "Chompshop ChompSaw Kid-Safe Cardboard Cutter",
+  "brand": "Chompshop",
+  "asin": "B0DYRF6D4C",
+  "ageMin": 5,
+  "ageMax": null,
+  "categories": [
+   "Engineering",
+   "Art & Design",
+   "Building"
+  ],
+  "priceBand": "$$$$",
+  "tagline": "A kid-safe power tool that chomps through cardboard, with no sharp blades",
+  "summary": "The ChompSaw uses a fast hole-punch motion behind a finger guard to cut straight lines, curves and slots in cardboard, paper, felt and craft foam up to 1/8 inch thick. It plugs into the wall, comes with a hole punch and scoring tool, and won Creative Toy of the Year at the 2026 Toy of the Year Awards.",
+  "highlights": [
+   "No sharp blades or spinning parts",
+   "Cuts cardboard, felt, paper and craft foam",
+   "Hole punch and scoring tool included"
+  ],
+  "skills": [
+   "Tool safety",
+   "Design and prototyping",
+   "Spatial reasoning",
+   "Fine motor skills"
+  ],
+  "considerations": [
+   "Expensive, and kids will need a steady supply of cardboard",
+   "Plug-in only and runs at about 70–75 dB; adult supervision recommended"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Birthday"
+  ],
+  "editorPick": true,
+  "source": "https://www.amazon.com/dp/B0DYRF6D4C (linked from The Toy Insider Hot 20 and STEM 10 on TODAY: https://www.today.com/shop/the-toy-insider-hottest-toys-2026-rcna596659 and Shop TODAY Best Toy Awards 2026: https://www.today.com/shop/shop-today-best-toy-awards-2026-rcna599909)",
+  "mfrUrl": "https://chompshop.com/products/chompsaw",
+  "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0629/4886/8236/files/ChompSaw_PDP_2.jpg",
+  "listPrice": 249,
+  "glance": {
+   "batteries": "none",
+   "batteryNote": "Plugs into a wall outlet; power supply stores under the lid",
+   "adultHelp": "some",
+   "playStyle": "either",
+   "bestFor": "want to turn every delivery box into a building project",
+   "inTheBox": "ChompSaw with power supply, hole punch, scoring tool, cutting mat, starter project"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/chompshop-chompsaw.webp"
+ },
+ {
+  "id": "lego-icons-project-hail-mary-11389",
+  "title": "LEGO Icons Project Hail Mary 11389",
+  "brand": "LEGO",
+  "asin": "B0FMYY67LH",
+  "ageMin": 18,
+  "ageMax": null,
+  "categories": [
+   "Building",
+   "Space"
+  ],
+  "priceBand": "$$$",
+  "tagline": "Microscale Hail Mary spacecraft with a crank that spins the crew module",
+  "summary": "An 830-piece display model of the spacecraft from Project Hail Mary, with a Ryland Grace minifigure and a Rocky figure. Turning a crank on the stand spins the crew module to show the ship's centrifugal gravity system.",
+  "highlights": [
+   "830 pieces, over 12 inches tall on its stand",
+   "Crank spins the crew module",
+   "Includes Ryland Grace and Rocky figures"
+  ],
+  "skills": [
+   "Following complex instructions",
+   "Patience",
+   "Spatial reasoning"
+  ],
+  "considerations": [
+   "LEGO rates it 18+; best for older teens who know the book or movie",
+   "A display model more than a toy to play with"
+  ],
+  "screenFree": true,
+  "requiresDevice": null,
+  "occasions": [
+   "Holiday",
+   "Birthday"
+  ],
+  "editorPick": false,
+  "source": "https://www.amazon.com/dp/B0FMYY67LH (linked from TODAY's Amazon top toys 2026: https://www.today.com/shop/amazon-top-toys-2026-rcna596578)",
+  "mfrUrl": "https://www.lego.com/en-us/product/project-hail-mary-11389",
+  "imageSourceUrl": "https://www.lego.com/cdn/product-assets/product.img.pri/11389_Prod.png",
+  "listPrice": 99.99,
+  "glance": {
+   "batteries": "none",
+   "batteryNote": null,
+   "adultHelp": "minimal",
+   "playStyle": "solo",
+   "bestFor": "are sci-fi and space fans ready for a detailed build",
+   "inTheBox": "830-piece spacecraft model, display stand with crank, 2 figures"
+  },
+  "addedAt": "2026-12-20",
+  "checkedAt": "2026-12-20",
+  "status": "active",
+  "priceCheckedAt": "2026-12-20",
+  "image": "/products/lego-icons-project-hail-mary-11389.webp"
  }
 ]

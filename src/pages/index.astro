@@ -9,6 +9,7 @@ import { products, ranked, ageLabel, fitsBand, photoFor, buyUrl, primaryInterest
 import { artUrl } from '../lib/art';
 import { GIFT_GUIDES, guideProducts } from '../lib/gifts';
 import { currentIssue } from '../lib/issue';
+import { season } from '../lib/season';
 import { getCollection } from 'astro:content';
 
 const issue = currentIssue();
@@ -28,7 +29,7 @@ for (const p of withPhoto(picks)) if (coverStars.length < 3 && !coverStars.inclu
 // Particle stage: the logo, then photographed picks across ages.
 const stageProducts = [...coverStars, ...withPhoto(picks).filter((p) => !coverStars.includes(p))].slice(0, 5);
 const stageItems = [
-  { image: '/favicon-192.png', href: null },
+  { image: season ? '/logo-holiday-192.png' : '/favicon-192.png', href: null },
   ...stageProducts.map((p) => ({ image: thumb(p), href: `/products/${p.id}/` })),
 ];
 
@@ -73,7 +74,12 @@ const ld = {
 
       <div class="cover-grid">
         <div class="cover-copy">
-          <p class="cover-kicker">Hand-picked STEM gifts · Ages 3 to 18+</p>
+          <p class="cover-kicker">{
+            season?.phase === 'christmas' && season.sleeps > 0 ? `🎄 ${season.sleeps} ${season.sleeps === 1 ? 'sleep' : 'sleeps'} till Christmas`
+            : season?.phase === 'christmas' ? '🎄 Merry Christmas from Electroys'
+            : season ? '✨ Happy New Year from Electroys'
+            : 'Hand-picked STEM gifts · Ages 3 to 18+'
+          }</p>
           <h1 class="cover-title">
             <span class="ct-line">Gifts that</span>
             <span class="ct-line">spark <em>big ideas.</em></span>

@@ -6,6 +6,7 @@ import SearchDialog from '../components/SearchDialog.astro';
 import CompareTray from '../components/CompareTray.astro';
 import TabBar from '../components/TabBar.astro';
 import IosInstallSheet from '../components/IosInstallSheet.astro';
+import { season } from '../lib/season';
 import displayFont from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2?url';
 import bodyFont from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import serifItalic from '@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2?url';
@@ -37,10 +38,14 @@ const ld = [
 const GTAG_ID = 'GTM-5CJ7GCKB'; // Google tag container → GA4 property G-67H7VTBMWZ
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" data-season={season?.phase}>
 <head>
   <meta charset="utf-8" />
-  <script is:inline>document.documentElement.classList.add('js');</script>
+  <script is:inline define:vars={{ seasonEnd: season?.endsAt ?? 0 }}>
+    document.documentElement.classList.add('js');
+    // Seasonal theme switches off on time even if this page was cached earlier.
+    if (seasonEnd && Date.now() >= seasonEnd) document.documentElement.removeAttribute('data-season');
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />

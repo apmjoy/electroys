@@ -1,5 +1,6 @@
 // Renders every raster logo file from the master vector logo (public/logo.svg):
-// favicons (16/32/48/192 + .ico), favicon.svg and logo-96.webp.
+// favicons (16/32/48/192 + .ico), favicon.svg, logo-96.webp and the holiday
+// stage image (from public/logo-holiday.svg).
 // Run after changing the logo, then: node scripts/make-app-icons.mjs && node scripts/make-og-image.mjs
 import sharp from 'sharp';
 import { copyFileSync, writeFileSync } from 'node:fs';
@@ -15,6 +16,9 @@ for (const size of [16, 32, 48, 192]) {
 await sharp(src, { density: 1200 }).resize(96, 96).webp({ quality: 92 }).toFile(pub('logo-96.webp'));
 console.log('wrote public/logo-96.webp');
 copyFileSync(src, pub('favicon.svg'));
+// Seasonal variant (Santa hat), used by the homepage particle stage in December.
+await sharp(pub('logo-holiday.svg'), { density: 1200 }).resize(192, 192).png({ compressionLevel: 9 }).toFile(pub('logo-holiday-192.png'));
+console.log('wrote public/logo-holiday-192.png');
 console.log('wrote public/favicon.svg');
 
 // .ico = a small header + directory, then the PNGs themselves (supported everywhere since Vista).
